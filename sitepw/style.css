@@ -1,0 +1,285 @@
+*{
+
+    padding:0;
+
+    margin:0;
+
+    box-sizing:border-box;
+
+}
+ 
+body{
+
+    background:#050505;
+
+}
+ 
+.topo{
+
+    background:#0d0d0d;
+
+    text-align:center;
+
+    font-size:2em;
+
+    color:red;
+
+    padding:5px;
+
+    border-bottom:1px solid red;
+ 
+    text-shadow:
+
+    0 0 5px #ee5085,
+
+    0 0 10px #ee5085,
+
+    0 0 20px #ee5085,
+
+    0 0 40px #ee5085;
+
+}
+ 
+.menu{
+
+    width:100%;
+
+    margin:0 auto;
+
+    background-color:#14001f;
+
+    padding:20px;
+
+    border-top:1px solid red;
+
+    border-bottom:1px solid red;
+
+    box-shadow:
+
+    0 0 10px #ee5085,
+
+    0 0 20px #ee5085;
+
+}
+ 
+li{
+
+    display:inline;
+
+}
+ 
+a{
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:20px 40px;
+
+    transition:0.3s;
+
+}
+ 
+a:hover{
+
+    background:red;
+ 
+    box-shadow:
+
+    0 0 10px #ee5085,
+
+    0 0 20px #ee5085,
+
+    0 0 40px #ee5085;
+ 
+    text-shadow:
+
+    0 0 5px white;
+
+}
+
+.cards{
+ 
+    display:flex;
+ 
+    justify-content:center;
+ 
+    gap:30px;
+ 
+    flex-wrap:wrap;
+ 
+    padding:40px;
+
+}
+ 
+.card{
+ 
+    width:250px;
+
+    height:350px;
+ 
+    background:#111;
+ 
+    border-radius:20px;
+ 
+    padding:20px;
+ 
+    text-align:center;
+ 
+    color:white;
+
+}
+ 
+.card img{
+ 
+    width:100%;
+
+    height:200px;
+ 
+    object-fit:contain;
+
+}
+
+.vermais{
+ 
+    display:inline-block;
+ 
+    margin-top:15px;
+ 
+    padding:10px 20px;
+
+}
+ 
+.vermais{
+
+    text-decoration: none;
+ 
+    background:red;;
+ 
+    color:#fff;
+ 
+    border-radius:5px;
+ 
+}
+
+.vermais:hover{
+
+box-shadow:
+
+    0 0 5px #ee5085,
+
+    0 0 25px #ee5085,
+
+    0 0 50px #ee5085,
+
+    0 0 100px #ee5085;
+
+}  
+ 
+.footer{
+ 
+    background:#0d0d0d;
+ 
+    text-align:center;
+ 
+    padding:20px;
+ 
+    margin-top:50px;
+ 
+    color:red;
+ 
+    border-top:1px solid red;
+ 
+    text-shadow:
+
+    0 0 5px #ee5085,
+
+    0 0 10px #ee5085;
+
+}
+
+.menu2{
+
+    display: none;
+
+}
+
+@media (max-width: 997px){
+ 
+    .menu2{
+
+        display: block;
+
+        text-align:left;
+
+        width:0;
+
+        padding:0px;
+
+        margin-left: 0px;
+
+    }
+
+    li{
+
+        display:block;
+
+    }
+ 
+    a{
+
+        text-decoration:underline;
+
+        display:block;
+
+        padding:15px;
+
+        color: red;
+
+    }
+
+    a:hover{
+
+    background:none;
+
+    box-shadow:none;
+
+    }
+
+    .menu{
+
+        display: none;
+
+    }
+
+     .topo{
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-self:flex-start;
+
+        font-size:1.5em;
+
+     }
+
+    .cards{
+
+        border-top:1px solid red;
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+ 
+    .card{
+
+        width:90%;
+
+    }
+
+}
+
+ 
